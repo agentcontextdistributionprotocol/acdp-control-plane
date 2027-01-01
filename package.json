@@ -43,7 +43,7 @@
     "class-validator": "^0.15.1",
     "drizzle-orm": "^0.45.4",
     "express": "5.3.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "ioredis": "^6.2.0",
     "jsonwebtoken": "^9.0.2",
     "pg": "^8.23.1",
